@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ahmed Slima | Full-stack developer for teachers, tutoring centres and small businesses</title>
+<meta name="description" content="Ahmed Slima is a full-stack developer in Egypt. He builds web platforms for teachers, tutoring centres and small businesses with C#, .NET, Python, Cloudflare and Postgres.">
+<meta name="author" content="Ahmed Slima">
+<meta name="keywords" content="Ahmed Slima, AhmedSlima, full-stack developer Egypt, .NET developer, ASP.NET Core, Python, Flutter, Cloudflare Workers, MathEng">
+<link rel="canonical" href="https://ahmedslima.github.io/AhmedSlima/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ahmed Slima | Full-stack developer">
+<meta property="og:description" content="Web platforms for teachers, tutoring centres and small businesses. Built with .NET, Python and Cloudflare.">
+<meta property="og:url" content="https://ahmedslima.github.io/AhmedSlima/">
+<meta property="og:image" content="https://ahmedslima.github.io/AhmedSlima/ahmed-slima.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ahmed Slima | Full-stack developer">
+<meta name="twitter:description" content="Web platforms for teachers, tutoring centres and small businesses.">
+<meta name="twitter:image" content="https://ahmedslima.github.io/AhmedSlima/ahmed-slima.jpg">
+<meta name="theme-color" content="#0d1117">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230d1117'/%3E%3Cpath d='M18 46 L32 18 L46 46' stroke='%233b82f6' stroke-width='6' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ahmed Slima",
+  "alternateName": "أحمد سليمة",
+  "url": "https://ahmedslima.github.io/AhmedSlima/",
+  "image": "https://ahmedslima.github.io/AhmedSlima/ahmed-slima.jpg",
+  "jobTitle": "Full-stack developer",
+  "nationality": "Egypt",
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Faculty of Computers and Information, Tanta University" },
+  "knowsAbout": ["C#", "ASP.NET Core", "Python", "SQL Server", "PostgreSQL", "Flutter", "Cloudflare Workers", "MediaPipe"],
+  "sameAs": ["https://github.com/AhmedSlima", "https://linkedin.com/in/ahmed-slima-383187241"]
+}
+</script>
+<style>
+  :root{
+    /* one spacing scale, used everywhere */
+    --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:48px; --s6:64px; --s7:96px;
+
+    /* flat colours, one accent */
+    --bg:#0d1117;
+    --panel:#151b23;
+    --line:#242c37;
+    --text:#e6edf3;
+    --muted:#98a6b5;
+    --accent:#3b82f6;
+    --accent-deep:#2f6fd8;
+    --radius:8px;
+    --max:1040px;
+
+    /* one motion language */
+    --ease:cubic-bezier(.22,.68,.16,1);
+    --dur:.7s;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;background:var(--bg);scroll-padding-top:76px}
+  body{
+    margin:0;
+    background:transparent;
+    color:var(--text);
+    font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    font-size:17px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img{max-width:100%;display:block}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{color:#6ba4f8}
+
+  /* the animated background */
+  #bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+
+  .skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;padding:var(--s1) var(--s2);z-index:99}
+  .skip:focus{left:var(--s2);top:var(--s2)}
+
+  .wrap{max-width:var(--max);margin:0 auto;padding-left:var(--s4);padding-right:var(--s4)}
+
+  /* scroll progress */
+  .progress{position:fixed;top:0;left:0;height:2px;width:100%;transform:scaleX(0);transform-origin:0 50%;background:var(--accent);z-index:60}
+
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(13,17,23,.86);
+    backdrop-filter:blur(10px);
+    -webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);height:64px}
+  .brand{color:var(--text);font-weight:600;letter-spacing:-.01em}
+  .brand:hover{color:var(--text)}
+  .nav-links{display:flex;align-items:center;gap:var(--s3)}
+  .nav-links a{color:var(--muted);font-size:15px;position:relative;padding:var(--s1) 0}
+  .nav-links a::after{
+    content:"";position:absolute;left:0;right:0;bottom:2px;height:1px;
+    background:var(--accent);transform:scaleX(0);transform-origin:0 50%;
+    transition:transform .4s var(--ease);
+  }
+  .nav-links a:hover,.nav-links a.active{color:var(--text)}
+  .nav-links a:hover::after,.nav-links a.active::after{transform:scaleX(1)}
+  .menu-btn{
+    display:none;background:transparent;color:var(--text);border:1px solid var(--line);
+    border-radius:var(--radius);padding:6px 12px;font:inherit;font-size:14px;cursor:pointer;
+  }
+
+  /* hero */
+  .hero{padding-top:var(--s7);padding-bottom:var(--s6)}
+  .hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:var(--s6);align-items:center}
+  .name{color:var(--muted);font-size:15px;margin:0 0 var(--s3)}
+  h1{
+    font-size:clamp(30px,4.4vw,54px);
+    line-height:1.08;
+    letter-spacing:-.03em;
+    font-weight:700;
+    margin:0 0 var(--s3);
+  }
+  .lead{color:var(--muted);font-size:18px;max-width:56ch;margin:0 0 var(--s4)}
+  .actions{display:flex;flex-wrap:wrap;gap:var(--s2);margin-bottom:var(--s4)}
+  .btn{
+    display:inline-block;background:var(--accent);color:#fff;border:1px solid var(--accent);
+    border-radius:var(--radius);padding:12px var(--s3);font-size:15px;font-weight:500;
+    transition:transform .35s var(--ease),background .35s var(--ease),border-color .35s var(--ease);
+  }
+  .btn:hover{background:var(--accent-deep);border-color:var(--accent-deep);color:#fff;transform:translateY(-2px)}
+  .btn.secondary{background:transparent;color:var(--text);border-color:var(--line)}
+  .btn.secondary:hover{border-color:var(--accent);color:var(--text)}
+  .muted{color:var(--muted)}
+  .portrait{
+    width:100%;max-width:320px;border-radius:var(--radius);border:1px solid var(--line);
+    aspect-ratio:1/1;object-fit:cover;
+    will-change:transform;
+  }
+
+  /* sections */
+  .rule{border-top:1px solid var(--line);padding-top:var(--s6);padding-bottom:var(--s6)}
+  h2{font-size:clamp(22px,2.4vw,30px);letter-spacing:-.02em;margin:0 0 var(--s2);font-weight:600}
+  .section-intro{color:var(--muted);margin:0 0 var(--s5);max-width:60ch}
+
+  /* projects */
+  .project{
+    padding:var(--s4) 0;
+    border-top:1px solid var(--line);
+    display:grid;grid-template-columns:1fr;gap:var(--s4);
+  }
+  .project:first-of-type{border-top:0}
+  .project.with-shot{grid-template-columns:1.1fr .9fr;align-items:start;gap:var(--s5)}
+  .project h3{margin:0;font-size:20px;letter-spacing:-.01em}
+  .project-head{display:flex;align-items:baseline;gap:var(--s2);margin-bottom:var(--s2)}
+  .year{color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums}
+  .project p{margin:0 0 var(--s2);color:#cfd8e3}
+  .stack{color:var(--muted);font-size:15px}
+  .links{display:flex;gap:var(--s2);align-items:center;font-size:15px}
+  .links span{color:var(--line)}
+  .shot{
+    border:1px solid var(--line);border-radius:var(--radius);width:100%;
+    transition:transform .6s var(--ease),border-color .6s var(--ease);
+  }
+  .project.with-shot:hover .shot{transform:scale(1.015);border-color:var(--accent)}
+  .project.with-shot:hover h3{color:var(--accent)}
+
+  /* skills */
+  .skill-list{margin:0;display:grid;gap:0}
+  .skill-row{display:grid;grid-template-columns:200px 1fr;gap:var(--s3);padding:var(--s2) 0;border-top:1px solid var(--line)}
+  .skill-row:first-child{border-top:0}
+  dt{color:var(--muted);font-size:15px}
+  dd{margin:0}
+
+  /* about */
+  .about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:var(--s6);align-items:start}
+  .about-grid p{margin:0 0 var(--s2);color:#cfd8e3}
+  .milestones{list-style:none;margin:0;padding:0}
+  .milestones li{
+    display:flex;justify-content:space-between;gap:var(--s3);
+    padding:var(--s1) 0;border-top:1px solid var(--line);font-size:15px;
+  }
+  .milestones li:first-child{border-top:0}
+  .milestones strong{font-weight:500}
+  .milestones span{color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+
+  /* contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--s6);align-items:start}
+  .contact-links{display:flex;gap:var(--s3);flex-wrap:wrap}
+  form{display:grid;gap:var(--s1)}
+  label{font-size:14px;color:var(--muted)}
+  input,textarea{
+    width:100%;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+    color:var(--text);font:inherit;font-size:15px;padding:10px var(--s2);margin-bottom:var(--s1);
+    transition:border-color .35s var(--ease),background .35s var(--ease);
+  }
+  input:focus,textarea:focus{outline:none;border-color:var(--accent);background:#111823}
+  textarea{min-height:120px;resize:vertical}
+  form .btn{justify-self:start;margin-top:var(--s1);cursor:pointer;font-family:inherit}
+  .form-note{font-size:14px;min-height:20px}
+  .form-note.ok{color:#3fb950}
+  .form-note.err{color:#f85149}
+
+  footer{border-top:1px solid var(--line);padding:var(--s4) 0}
+  .foot{display:flex;justify-content:space-between;gap:var(--s3);color:var(--muted);font-size:14px}
+
+  /* ---------- motion ---------- */
+  /* everything below only runs when JS is on, so the page reads fine without it */
+  .js .reveal{
+    opacity:0;transform:translate3d(0,26px,0);
+    transition:opacity var(--dur) var(--ease),transform var(--dur) var(--ease);
+    transition-delay:calc(var(--i,0) * 70ms);
+  }
+  .js .reveal.in{opacity:1;transform:none}
+
+  .js .hero h1 .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.06em}
+  .js .hero h1 .w > span{
+    display:inline-block;transform:translate3d(0,110%,0);
+    transition:transform .95s var(--ease);
+    transition-delay:calc(var(--i,0) * 45ms);
+  }
+  .js .hero.ready h1 .w > span{transform:none}
+  .js .hero .fade{opacity:0;transform:translate3d(0,14px,0);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+  .js .hero.ready .fade{opacity:1;transform:none}
+  .js .hero.ready .fade.d1{transition-delay:.15s}
+  .js .hero.ready .fade.d2{transition-delay:.3s}
+  .js .hero.ready .fade.d3{transition-delay:.45s}
+  .js .hero.ready .fade.d4{transition-delay:.6s}
+
+  @media (max-width:860px){
+    .wrap{padding-left:var(--s3);padding-right:var(--s3)}
+    .hero{padding-top:var(--s6);padding-bottom:var(--s5)}
+    .hero-grid{grid-template-columns:1fr;gap:var(--s4)}
+    .hero-grid > div:last-child{order:-1}
+    .portrait{max-width:220px}
+    .project.with-shot{grid-template-columns:1fr}
+    .about-grid,.contact-grid{grid-template-columns:1fr;gap:var(--s5)}
+    .skill-row{grid-template-columns:1fr;gap:var(--s1)}
+    .nav-links{
+      display:none;position:absolute;left:0;right:0;top:64px;
+      flex-direction:column;align-items:flex-start;gap:0;
+      background:var(--bg);border-bottom:1px solid var(--line);padding:var(--s1) var(--s3) var(--s2);
+    }
+    .nav-links.open{display:flex}
+    .nav-links a{padding:var(--s1) 0;width:100%}
+    .menu-btn{display:block}
+  }
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .js .reveal,.js .hero .fade{opacity:1;transform:none;transition:none}
+    .js .hero h1 .w > span{transform:none;transition:none}
+    .project.with-shot:hover .shot,.btn:hover{transform:none}
+    #bg{display:none}
+  }
+</style>
+<script>document.documentElement.className += ' js';</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">Ahmed Slima</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Menu">Menu</button>
+    <nav class="nav-links" id="navLinks" aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="https://github.com/AhmedSlima" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap hero" id="top">
+    <div class="hero-grid">
+      <div>
+        <p class="name fade d1">Ahmed Slima, full-stack developer in Egypt</p>
+        <h1 id="headline">I build web platforms for teachers, tutoring centres and small businesses.</h1>
+        <p class="lead fade d2">
+          C# and .NET on the back end, Python for the tooling and computer vision, Cloudflare and Postgres in
+          production. I take a platform from the database schema to the live site, and I run two of my own.
+        </p>
+        <div class="actions fade d3">
+          <a class="btn" href="#projects">See the projects</a>
+          <a class="btn secondary" href="https://github.com/AhmedSlima" target="_blank" rel="noopener">GitHub profile</a>
+        </div>
+        <p class="muted fade d4" style="font-size:14.5px;margin:0">
+          C#, ASP.NET Core, Python, SQL Server, PostgreSQL, Flutter, Cloudflare.
+        </p>
+      </div>
+      <div class="fade d2">
+        <img class="portrait" id="portrait" src="ahmed-slima.jpg" alt="Ahmed Slima" width="400" height="400">
+      </div>
+    </div>
+  </div>
+
+  <section id="projects" class="rule">
+    <div class="wrap">
+      <h2 class="reveal">Projects</h2>
+      <p class="section-intro reveal">
+        Real products, course projects and team work. Each one says what I did on it, so it is clear what is mine.
+      </p>
+
+      <article class="project with-shot reveal">
+        <div>
+          <div class="project-head"><h3>MathEng</h3><span class="year">2026</span></div>
+          <p>
+            My own online math platform for primary and preparatory students in Egypt and Saudi Arabia. Recorded
+            lessons, 60-minute live sessions, auto-graded quizzes, parent follow-up, and manual transfer payments
+            that the admin reviews with the receipt. Prices and curriculum follow the student's country, and an
+            activation code can open a grade, a level or specific lessons and add free sessions.
+          </p>
+          <p class="stack">Built with Cloudflare Workers and Pages, Neon Postgres, TypeScript and Backblaze B2. I designed it and built it with AI assistance.</p>
+          <p class="links"><a href="https://matheng.pages.dev/" target="_blank" rel="noopener">Live site</a></p>
+        </div>
+        <figure style="margin:0">
+          <img class="shot" src="matheng.jpg" alt="MathEng home page, live at matheng.pages.dev" loading="lazy">
+        </figure>
+      </article>
+
+      <article class="project reveal">
+        <div>
+          <div class="project-head"><h3>Zabbatha (ظبّطها)</h3><span class="year">2026</span></div>
+          <p>
+            A shift-work and home-services marketplace for Egypt. Workers and tradespeople browse and apply for
+            shifts, employers and individuals post work and pick applicants, and the app tracks attendance and
+            ratings. Role-based auth, an admin panel for places and users, and a Flutter app that also ships as a
+            web app. The demo backend is off for now, so there is no live link here.
+          </p>
+          <p class="stack">Built with .NET 8, Flutter, PostgreSQL and JWT.</p>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div>
+          <div class="project-head"><h3>Khatwaty (خطوتي)</h3><span class="year">2026</span></div>
+          <p>
+            My graduation project: a platform that organises the follow-up of autistic children between the
+            specialist, the parent and the child. Specialists assign activities, parents review progress, and
+            children work through a picture-based interface. Eleven people on the project and I am one of four
+            backend developers.
+          </p>
+          <p class="stack">Built with ASP.NET Core, EF Core, SQL Server and JWT. The repository is private to the team.</p>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div>
+          <div class="project-head"><h3>Eshara (إشارة)</h3><span class="year">2026</span></div>
+          <p>
+            An Arabic sign language translator that runs on a laptop camera. MediaPipe takes 21 hand landmarks, a
+            classifier reads the letter, and the app speaks it in Arabic while the letters build into a sentence.
+            The trained classifier reached 96.2% on a 14,202-image dataset of 32 letters. Team of three for the
+            Computer Vision course.
+          </p>
+          <p class="stack">Built with Python, MediaPipe, OpenCV, scikit-learn and gTTS.</p>
+          <p class="links"><a href="https://github.com/AhmedSlima/arsl-translator" target="_blank" rel="noopener">Source on GitHub</a></p>
+        </div>
+      </article>
+
+      <article class="project with-shot reveal">
+        <div>
+          <div class="project-head"><h3>Personal AI Assistant</h3><span class="year">2026</span></div>
+          <p>
+            An open-source assistant you message on WhatsApp. It answers through the official WhatsApp Cloud API,
+            routes each request across free model providers and switches model when one hits its limit, and carries
+            a coding agent that plans a task, writes the files, runs the tests and reports back.
+          </p>
+          <p class="stack">Built with Python, the WhatsApp Cloud API, Supabase and Judge0.</p>
+          <p class="links">
+            <a href="https://github.com/AhmedSlima/personal-assistant" target="_blank" rel="noopener">Source on GitHub</a>
+            <span>|</span>
+            <a href="https://ahmedslima.github.io/personal-assistant/" target="_blank" rel="noopener">Project page</a>
+          </p>
+        </div>
+        <figure style="margin:0">
+          <img class="shot" src="assistant.jpg" alt="The Personal AI Assistant project page" loading="lazy">
+        </figure>
+      </article>
+
+      <article class="project with-shot reveal">
+        <div>
+          <div class="project-head"><h3>Code Illa Rob3 (كود إلا ربع)</h3><span class="year">2026</span></div>
+          <p>
+            An AI software company you talk to by voice. A CEO agent takes the request and hands it to specialist
+            engineers for architecture, security, backend, frontend, QA and DevOps, and the team returns a working
+            project. The demo page shows the office and the staff at their desks.
+          </p>
+          <p class="stack">Built with Python, a multi-agent setup and Supabase.</p>
+          <p class="links"><a href="https://ahmedslima.github.io/personal-assistant/jarvis.html" target="_blank" rel="noopener">Open the demo</a></p>
+        </div>
+        <figure style="margin:0">
+          <img class="shot" src="code-illa-rob3.jpg" alt="The Code Illa Rob3 demo page with the virtual office" loading="lazy">
+        </figure>
+      </article>
+
+      <article class="project reveal">
+        <div>
+          <div class="project-head"><h3>Xcelerate</h3><span class="year">2026</span></div>
+          <p>
+            An educational platform built as the graduation project of my DEPI programme, with a team of three.
+            I built the home page and several of the other front-end pages.
+          </p>
+          <p class="stack">Built with HTML, CSS and JavaScript.</p>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div>
+          <div class="project-head"><h3>Academy Platform</h3><span class="year">2026, in development</span></div>
+          <p>
+            A multi-tenant product for tutoring centres. Every academy gets its own subdomain with isolated data,
+            and the centre manages students, groups, attendance, teacher dues, revenue, expenses and exams.
+          </p>
+          <p class="stack">Multi-tenant design on PostgreSQL.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills" class="rule">
+    <div class="wrap">
+      <h2 class="reveal">Skills</h2>
+      <p class="section-intro reveal">Backend first, with enough front end and cloud to take a product from an idea to a live URL.</p>
+      <dl class="skill-list">
+        <div class="skill-row reveal">
+          <dt>Backend</dt>
+          <dd>C#, ASP.NET Core, EF Core, REST APIs, JWT auth, Python</dd>
+        </div>
+        <div class="skill-row reveal">
+          <dt>Data</dt>
+          <dd>SQL Server, PostgreSQL, SQLite, Supabase, Neon, schema design</dd>
+        </div>
+        <div class="skill-row reveal">
+          <dt>Front end</dt>
+          <dd>HTML, CSS, JavaScript, Flutter and Dart, responsive layouts</dd>
+        </div>
+        <div class="skill-row reveal">
+          <dt>AI and computer vision</dt>
+          <dd>MediaPipe, OpenCV, scikit-learn, LLM routing, AI-assisted development</dd>
+        </div>
+        <div class="skill-row reveal">
+          <dt>Cloud and tools</dt>
+          <dd>Cloudflare Workers, Cloudflare Pages, Render, Git, GitHub, Backblaze B2</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="about" class="rule">
+    <div class="wrap">
+      <h2 class="reveal">About</h2>
+      <div class="about-grid">
+        <div>
+          <p class="reveal">
+            I am a final-year computer science student at the Faculty of Computers and Information, Tanta
+            University. I have been building software the whole way through: course projects, a graduation project
+            with a team of eleven, and products of my own that are live on the internet.
+          </p>
+          <p class="reveal">
+            I teach math to primary and preparatory students, and MathEng came out of that. I wanted one place
+            where a student could watch a lesson, book a live session, take a quiz and let their parent follow the
+            progress, so I built it and put it online.
+          </p>
+          <p class="reveal">
+            I work best on the backend, and I am comfortable enough on the front end and in the cloud to ship the
+            whole thing. I am looking for an internship or a junior role where I can keep building real systems
+            with a team.
+          </p>
+        </div>
+        <ul class="milestones">
+          <li class="reveal"><strong>MathEng goes live</strong><span>2026</span></li>
+          <li class="reveal"><strong>Graduation project: Khatwaty</strong><span>2026</span></li>
+          <li class="reveal"><strong>DEPI programme, project Xcelerate</strong><span>2026</span></li>
+          <li class="reveal"><strong>CCNA Routing and Switching, NTI and Digital Egypt, 90 hours</strong><span>2026</span></li>
+          <li class="reveal"><strong>Faculty of Computers and Information, Tanta University</strong><span>Final year</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="rule">
+    <div class="wrap">
+      <h2 class="reveal">Contact</h2>
+      <div class="contact-grid">
+        <div class="reveal">
+          <p class="muted">
+            If you have a role, a project or a question, send a message here or find me on GitHub and LinkedIn.
+            I read everything and I reply.
+          </p>
+          <div class="contact-links">
+            <a href="https://github.com/AhmedSlima" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://linkedin.com/in/ahmed-slima-383187241" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://t.me/Ahmedslima11" target="_blank" rel="noopener">Telegram</a>
+          </div>
+        </div>
+        <form id="contactForm" class="reveal" action="https://formspree.io/f/xgvadrpr" method="POST">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required autocomplete="name">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required autocomplete="email">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required></textarea>
+          <div class="form-note" id="formNote" role="status" aria-live="polite"></div>
+          <button class="btn" type="submit">Send message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>&copy; <span id="year">2026</span> Ahmed Slima</span>
+    <a href="#top">Back to top</a>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var reduceOn = reduce.matches;
+
+  /* ---------- background: nodes that drift, follow the pointer, react to scroll and to a click ---------- */
+  (function background() {
+    var c = document.getElementById('bg');
+    if (!c || !c.getContext) return;
+    var ctx = c.getContext('2d');
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var W = 0, H = 0, nodes = [], raf = null, last = 0;
+    var pointer = { x: -9999, y: -9999, on: false };
+    var scrollY = window.pageYOffset || 0;
+    var pulses = [];
+
+    function build() {
+      W = window.innerWidth;
+      H = window.innerHeight;
+      c.width = Math.round(W * dpr);
+      c.height = Math.round(H * dpr);
+      c.style.width = W + 'px';
+      c.style.height = H + 'px';
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var count = W < 700 ? 22 : Math.min(58, Math.round(W / 24));
+      nodes = [];
+      for (var i = 0; i < count; i++) {
+        nodes.push({
+          x: Math.random() * W,
+          y: Math.random() * H,
+          vx: (Math.random() - .5) * .22,
+          vy: (Math.random() - .5) * .22,
+          r: Math.random() * 1.5 + .9,
+          depth: .12 + Math.random() * .5,
+          bright: Math.random() > .62
+        });
+      }
+    }
+
+    function step(now) {
+      var dt = Math.min((now - last) / 16.67, 2.5) || 1;
+      last = now;
+      ctx.clearRect(0, 0, W, H);
+
+      var i, n, px, py;
+      var positions = [];
+
+      for (i = 0; i < nodes.length; i++) {
+        n = nodes[i];
+        n.x += n.vx * dt;
+        n.y += n.vy * dt;
+        if (n.x < -20) n.x = W + 20;
+        if (n.x > W + 20) n.x = -20;
+        if (n.y < -20) n.y = H + 20;
+        if (n.y > H + 20) n.y = -20;
+
+        px = n.x;
+        py = n.y - scrollY * n.depth;
+
+        // keep the field wrapping vertically so the scroll never shows an edge
+        py = ((py % H) + H) % H;
+
+        if (pointer.on) {
+          var dx = px - pointer.x, dy = py - pointer.y;
+          var d2 = dx * dx + dy * dy;
+          if (d2 < 30000 && d2 > 1) {
+            var f = (1 - d2 / 30000) * 26 / Math.sqrt(d2);
+            px += dx * f;
+            py += dy * f;
+          }
+        }
+        positions.push([px, py]);
+      }
+
+      // a click sends a ring outward from where it landed
+      for (i = pulses.length - 1; i >= 0; i--) {
+        pulses[i].t += dt;
+        if (pulses[i].t > 60) pulses.splice(i, 1);
+      }
+      for (var p = 0; p < pulses.length; p++) {
+        var pu = pulses[p];
+        var rad = pu.t * 9;
+        var alpha = Math.max(0, .5 - pu.t / 60);
+        ctx.beginPath();
+        ctx.arc(pu.x, pu.y, rad, 0, Math.PI * 2);
+        ctx.strokeStyle = 'rgba(59,130,246,' + alpha.toFixed(3) + ')';
+        ctx.lineWidth = 1;
+        ctx.stroke();
+      }
+
+      // links
+      for (i = 0; i < positions.length; i++) {
+        for (var j = i + 1; j < positions.length; j++) {
+          var ax = positions[i][0], ay = positions[i][1];
+          var bx = positions[j][0], by = positions[j][1];
+          var ddx = ax - bx, ddy = ay - by;
+          var dd = ddx * ddx + ddy * ddy;
+          if (dd < 19000) {
+            var a = (1 - dd / 19000) * .16;
+            ctx.beginPath();
+            ctx.moveTo(ax, ay);
+            ctx.lineTo(bx, by);
+            ctx.strokeStyle = 'rgba(59,130,246,' + a.toFixed(3) + ')';
+            ctx.lineWidth = 1;
+            ctx.stroke();
+          }
+        }
+      }
+
+      // dots
+      for (i = 0; i < positions.length; i++) {
+        n = nodes[i];
+        ctx.beginPath();
+        ctx.arc(positions[i][0], positions[i][1], n.r, 0, Math.PI * 2);
+        ctx.fillStyle = n.bright ? 'rgba(59,130,246,.75)' : 'rgba(152,166,181,.5)';
+        ctx.fill();
+      }
+
+      raf = requestAnimationFrame(step);
+    }
+
+    function start() {
+      if (raf || reduceOn || document.hidden) return;
+      last = performance.now();
+      raf = requestAnimationFrame(step);
+    }
+    function stop() {
+      if (raf) { cancelAnimationFrame(raf); raf = null; }
+    }
+
+    function still() {
+      // one frame, no loop: the field is drawn once and left alone
+      stop();
+      last = performance.now();
+      raf = requestAnimationFrame(function (t) { step(t); stop(); });
+    }
+
+    build();
+    if (reduceOn) still(); else start();
+
+    window.addEventListener('resize', function () {
+      build();
+      if (reduceOn) still();
+    }, { passive: true });
+
+    window.addEventListener('pointermove', function (e) {
+      pointer.x = e.clientX; pointer.y = e.clientY; pointer.on = true;
+    }, { passive: true });
+
+    window.addEventListener('pointerleave', function () { pointer.on = false; });
+
+    window.addEventListener('pointerdown', function (e) {
+      if (reduceOn) return;
+      pulses.push({ x: e.clientX, y: e.clientY, t: 0 });
+    }, { passive: true });
+
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) stop(); else start();
+    });
+  })();
+
+  /* ---------- scroll: progress bar, portrait parallax, active nav link ---------- */
+  (function scrolling() {
+    var bar = document.getElementById('progress');
+    var portrait = document.getElementById('portrait');
+    var heroGrid = document.querySelector('.hero-grid');
+    var links = Array.prototype.slice.call(document.querySelectorAll('.nav-links a[href^="#"]'));
+    var sections = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+    var ticking = false;
+
+    function update() {
+      ticking = false;
+      var y = window.pageYOffset || document.documentElement.scrollTop;
+      var max = document.documentElement.scrollHeight - window.innerHeight;
+      if (bar) bar.style.transform = 'scaleX(' + (max > 0 ? Math.min(y / max, 1) : 0) + ')';
+
+      if (!reduceOn) {
+        if (portrait) {
+          var shift = Math.max(-24, Math.min(24, y * 0.04));
+          portrait.style.transform = 'translate3d(0,' + shift.toFixed(2) + 'px,0)';
+        }
+        // the hero drifts up a little faster than the page, then settles
+        if (heroGrid && y < window.innerHeight * 1.2) {
+          heroGrid.style.transform = 'translate3d(0,' + (y * 0.1).toFixed(2) + 'px,0)';
+          heroGrid.style.opacity = Math.max(.25, 1 - y / (window.innerHeight * .9)).toFixed(3);
+        }
+      }
+
+      var current = -1;
+      for (var i = 0; i < sections.length; i++) {
+        var s = sections[i];
+        if (s && s.getBoundingClientRect().top <= 140) current = i;
+      }
+      links.forEach(function (a, i) { a.classList.toggle('active', i === current); });
+    }
+
+    window.addEventListener('scroll', function () {
+      if (!ticking) { ticking = true; requestAnimationFrame(update); }
+    }, { passive: true });
+    update();
+  })();
+
+  /* ---------- reveal on scroll ---------- */
+  (function reveals() {
+    var items = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+    if (!items.length) return;
+
+    // stagger neighbours inside the same block
+    var byParent = new Map();
+    items.forEach(function (el) {
+      var n = byParent.get(el.parentNode) || 0;
+      el.style.setProperty('--i', Math.min(n, 6));
+      byParent.set(el.parentNode, n + 1);
+    });
+
+    if (reduceOn || !('IntersectionObserver' in window)) {
+      items.forEach(function (el) { el.classList.add('in'); });
+      return;
+    }
+    var fired = false;
+    var io = new IntersectionObserver(function (entries) {
+      fired = true;
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    items.forEach(function (el) { io.observe(el); });
+
+    // safety net: if the observer never reports, show the content rather than hide it
+    setTimeout(function () {
+      if (fired) return;
+      items.forEach(function (el) { el.classList.add('in'); });
+    }, 1500);
+  })();
+
+  /* ---------- hero: headline rises word by word ---------- */
+  (function hero() {
+    var h = document.getElementById('headline');
+    var heroEl = document.querySelector('.hero');
+    if (!h || !heroEl) return;
+    var words = h.textContent.trim().split(/\s+/);
+    h.textContent = '';
+    words.forEach(function (w, i) {
+      var outer = document.createElement('span');
+      outer.className = 'w';
+      outer.style.setProperty('--i', i);
+      var inner = document.createElement('span');
+      inner.textContent = w;
+      outer.appendChild(inner);
+      h.appendChild(outer);
+      if (i < words.length - 1) h.appendChild(document.createTextNode(' '));
+    });
+    setTimeout(function () { heroEl.classList.add('ready'); }, 40);
+  })();
+
+  /* ---------- nav menu, year, contact form ---------- */
+  (function ui() {
+    var btn = document.getElementById('menuBtn');
+    var links = document.getElementById('navLinks');
+    if (btn && links) {
+      btn.addEventListener('click', function () {
+        var open = links.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      links.addEventListener('click', function (e) {
+        if (e.target.tagName === 'A') {
+          links.classList.remove('open');
+          btn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+
+    var year = document.getElementById('year');
+    if (year) year.textContent = new Date().getFullYear();
+
+    var form = document.getElementById('contactForm');
+    var note = document.getElementById('formNote');
+    if (form) {
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        note.className = 'form-note';
+        note.textContent = '';
+        fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+          .then(function (res) {
+            if (!res.ok) throw new Error('failed');
+            note.className = 'form-note ok';
+            note.textContent = 'Message sent. Thank you, I will get back to you.';
+            form.reset();
+          })
+          .catch(function () {
+            note.className = 'form-note err';
+            note.textContent = 'Something went wrong. Please try again, or reach me on LinkedIn.';
+          });
+      });
+    }
+  })();
+})();
+</script>
+</body>
+</html>
