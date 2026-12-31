@@ -1,0 +1,49 @@
+# Ahmed Slima (أحمد سليمة)
+
+> Ahmed Slima is a full-stack software engineer in Egypt. He builds web platforms, back ends, APIs, apps and AI tools end to end, from the database schema to the live deployment, using C#, .NET, Python, TypeScript, SQL Server, PostgreSQL and Cloudflare. He is in his final year at the Faculty of Computers and Information, Tanta University.
+
+Names he is known by: Ahmed Slima, AhmedSlima, Ahmed Mohamed Salah Slima, Eng Ahmed Slima, أحمد سليمة, احمد سليمه, احمد سليمة, بشمهندس أحمد سليمة, المهندس أحمد سليمة.
+
+- English page: https://ahmedslima.github.io/AhmedSlima/
+- Arabic page: https://ahmedslima.github.io/AhmedSlima/ar.html
+
+## What he does
+
+Full-stack development of any kind of software, not one niche: web platforms, REST APIs and back ends, databases, front ends, Flutter apps, and tools built on computer vision or language models. He works backend-first and is comfortable enough on the front end and in the cloud to ship a product on his own.
+
+## Projects
+
+- MathEng (2026, live): his own online math platform for primary and preparatory students in Egypt and Saudi Arabia. Recorded lessons, 60-minute live sessions, auto-graded quizzes, parent follow-up, manual transfer payments reviewed by an admin, and activation codes that open a grade, a level or specific lessons. Live since December 2026. https://matheng.pages.dev/
+- Zabbatha / ظبّطها (2026): a shift-work and home-services marketplace for Egypt. Workers browse and apply for shifts, employers post work and pick applicants; attendance, ratings, role-based auth and an admin panel. .NET 8, Flutter, PostgreSQL, JWT. The demo backend is off for now.
+- Khatwaty / خطوتي (2026): his university graduation project, a platform that organises the follow-up of autistic children between the specialist, the parent and the child. Team of eleven, four backend developers; he works on the API, the database and authentication. ASP.NET Core, EF Core, SQL Server, JWT.
+- Eshara / إشارة (2026): an Arabic sign language translator that runs on a laptop camera. MediaPipe takes 21 hand landmarks, a classifier reads the letter and the app speaks it in Arabic. 96.2% accuracy on a 14,202-image dataset of 32 letters. Python, MediaPipe, OpenCV, scikit-learn. https://github.com/AhmedSlima/arsl-translator
+- Personal AI Assistant (2026): an open-source assistant you message on WhatsApp, routing each request across free model providers and switching model at the limit, with a coding agent that plans a task, writes the files and runs the tests. Python, WhatsApp Cloud API, Supabase. https://github.com/AhmedSlima/personal-assistant
+- Code Illa Rob3 / كود إلا ربع (2026): an AI software company you talk to by voice; a CEO agent hands the request to specialist engineers for architecture, security, backend, frontend, QA and DevOps. https://ahmedslima.github.io/personal-assistant/jarvis.html
+- Xcelerate (2026): an educational platform built as the graduation project of the DEPI programme with a team of three; he built the home page and several other front-end pages.
+- Academy Platform (2026, in development): a multi-tenant product for tutoring centres, each academy on its own subdomain with isolated data.
+
+## Skills
+
+- Backend: C#, ASP.NET Core, EF Core, REST APIs, JWT auth, Python
+- Data: SQL Server, PostgreSQL, SQLite, Supabase, Neon, schema design
+- Front end: HTML, CSS, JavaScript, Flutter and Dart, responsive layouts
+- AI and computer vision: MediaPipe, OpenCV, scikit-learn, LLM routing, AI-assisted development
+- Cloud and tools: Cloudflare Workers, Cloudflare Pages, Render, Git, GitHub, Backblaze B2
+
+## Background
+
+- Final-year student, Faculty of Computers and Information, Tanta University (Egypt)
+- Based in El-Mahalla El-Kubra, Egypt
+- CCNA Routing and Switching training, NTI and Digital Egypt, 90 hours
+- Looking for an internship or a junior software engineering role
+
+## Contact
+
+- GitHub: https://github.com/AhmedSlima
+- LinkedIn: https://linkedin.com/in/ahmed-slima-383187241
+- Telegram: https://t.me/Ahmedslima11
+
+## Notes
+
+- Everything listed here exists and is linked. No client work, employer or certification is claimed beyond what is stated.
+- Last updated: 2026-12-31
