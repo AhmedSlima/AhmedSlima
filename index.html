@@ -12,11 +12,11 @@
 <meta property='og:title' content='Ahmed Slima | Full-stack developer'>
 <meta property='og:description' content='Web platforms for teachers, tutoring centres and small businesses. Built with .NET, Python and Cloudflare.'>
 <meta property='og:url' content='https://ahmedslima.github.io/AhmedSlima/'>
-<meta property='og:image' content='https://ahmedslima.github.io/AhmedSlima/ahmed-slima-3.jpg'>
+<meta property='og:image' content='https://ahmedslima.github.io/AhmedSlima/ahmed-slima-contact.jpg'>
 <meta name='twitter:card' content='summary_large_image'>
 <meta name='twitter:title' content='Ahmed Slima | Full-stack developer'>
 <meta name='twitter:description' content='Web platforms for teachers, tutoring centres and small businesses.'>
-<meta name='twitter:image' content='https://ahmedslima.github.io/AhmedSlima/ahmed-slima-3.jpg'>
+<meta name='twitter:image' content='https://ahmedslima.github.io/AhmedSlima/ahmed-slima-contact.jpg'>
 <meta name='theme-color' content='#090d20'>
 <link rel='icon' href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23090d20'/%3E%3Crect x='14' y='14' width='12' height='12' fill='%23ff9266'/%3E%3Crect x='38' y='14' width='12' height='12' fill='%23f8f3eb'/%3E%3Crect x='14' y='38' width='12' height='12' fill='%23f8f3eb'/%3E%3Crect x='38' y='38' width='12' height='12' fill='%23ff9266'/%3E%3C/svg%3E">
 <link rel='preconnect' href='https://fonts.googleapis.com'>
@@ -29,7 +29,7 @@
   "name": "Ahmed Slima",
   "alternateName": "أحمد سليمة",
   "url": "https://ahmedslima.github.io/AhmedSlima/",
-  "image": "https://ahmedslima.github.io/AhmedSlima/ahmed-slima-3.jpg",
+  "image": "https://ahmedslima.github.io/AhmedSlima/ahmed-slima-contact.jpg",
   "jobTitle": "Full-stack developer",
   "nationality": "Egypt",
   "alumniOf": { "@type": "CollegeOrUniversity", "name": "Faculty of Computers and Information, Tanta University" },
@@ -204,8 +204,8 @@
   .contact-links a{display:flex;align-items:center;justify-content:space-between;gap:var(--s2);padding:13px 0;border-bottom:1px solid var(--line-soft);color:var(--text);font-size:15px;transition:color .3s var(--ease),padding-left .3s var(--ease)}
   .contact-links a:hover{color:var(--accent);padding-left:6px}
   .contact-links a .arrow{color:var(--accent)}
-  .contact-photo{margin-top:var(--s4);width:280px;max-width:100%;border:1px solid var(--line);border-radius:var(--radius);padding:6px;background:var(--panel-2);transform:translateY(var(--py,0px));transition:transform .5s var(--ease);will-change:transform}
-  .contact-photo img{width:100%;height:auto;border-radius:3px}
+  .contact-photo{margin-top:var(--s4);width:280px;max-width:100%;aspect-ratio:1;border:1px solid var(--line);border-radius:var(--radius);padding:6px;background:var(--panel-2);transform:translateY(var(--py,0px));transition:transform .5s var(--ease);will-change:transform}
+  .contact-photo img{display:block;width:100%;height:100%;object-fit:contain;background:var(--panel-2);border-radius:3px}
   form{border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);padding:var(--s3);transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(var(--py,0px));transition:transform .5s var(--ease);will-change:transform}
   form label{display:block;font-size:13px;color:var(--muted);margin:0 0 6px}
   form .field+ .field{margin-top:var(--s2)}
@@ -484,7 +484,7 @@
             <a href="https://linkedin.com/in/ahmed-slima-383187241" target="_blank" rel="noopener">LinkedIn <span class="arrow">↗</span></a>
             <a href="https://t.me/Ahmedslima11" target="_blank" rel="noopener">Telegram <span class="arrow">↗</span></a>
           </div>
-          <div class="contact-photo" data-par="14"><img id="contactPhoto" src="ahmed-slima-3.jpg" alt="Ahmed Slima" width="280" height="280" loading="lazy"></div>
+          <div class="contact-photo" data-par="14"><img id="contactPhoto" src="ahmed-slima-contact.jpg" alt="Ahmed Slima" width="479" height="800" loading="lazy"></div>
         </div>
         <form id="contactForm" class="reveal" data-par="12" action="https://formspree.io/f/xgvadrpr" method="POST">
           <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" required autocomplete="name"></div>
