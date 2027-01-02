@@ -344,9 +344,10 @@
   .strip-inner{display:flex;align-items:center;gap:22px}
   .strip-label{flex:none;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#6d778f}
   .marquee{overflow:hidden;flex:1;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-  .marquee-track{display:flex;gap:34px;width:max-content;animation:slide 42s linear infinite}
+  .marquee-group{display:flex;gap:34px;padding-inline-end:34px}
+  .marquee-track{display:flex;width:max-content;will-change:transform;animation:slide 42s linear infinite}
   .marquee-track span{font-size:13px;color:var(--ink-2);white-space:nowrap;opacity:.72}
-  @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  @keyframes slide{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
 
   /* ---------- sections ---------- */
   .sec{position:relative;padding:var(--s7) 0}
@@ -540,8 +541,8 @@
       <span class="strip-label">Technical stack</span>
       <div class="marquee">
         <div class="marquee-track" id="marquee">
-          <span>C#</span><span>ASP.NET Core</span><span>Python</span><span>SQL Server</span><span>PostgreSQL</span><span>Flutter</span><span>Cloudflare Workers</span><span>MediaPipe</span><span>TypeScript</span><span>EF Core</span><span>OpenCV</span><span>JWT auth</span>
-          <span>C#</span><span>ASP.NET Core</span><span>Python</span><span>SQL Server</span><span>PostgreSQL</span><span>Flutter</span><span>Cloudflare Workers</span><span>MediaPipe</span><span>TypeScript</span><span>EF Core</span><span>OpenCV</span><span>JWT auth</span>
+          <div class="marquee-group"><span>C#</span><span>ASP.NET Core</span><span>Python</span><span>SQL Server</span><span>PostgreSQL</span><span>Flutter</span><span>Cloudflare Workers</span><span>MediaPipe</span><span>TypeScript</span><span>EF Core</span><span>OpenCV</span><span>JWT auth</span></div>
+          <div class="marquee-group" aria-hidden="true"><span>C#</span><span>ASP.NET Core</span><span>Python</span><span>SQL Server</span><span>PostgreSQL</span><span>Flutter</span><span>Cloudflare Workers</span><span>MediaPipe</span><span>TypeScript</span><span>EF Core</span><span>OpenCV</span><span>JWT auth</span></div>
         </div>
       </div>
     </div>
@@ -864,9 +865,9 @@
   var bar = document.getElementById('progress');
   var links = [].slice.call(document.querySelectorAll('.nav-links a'));
   var secs = links.map(function (a) { var h = a.getAttribute('href'); return h && h.charAt(0) === '#' ? document.querySelector(h) : null; });
-  var lastY = window.pageYOffset, boost = 0, track = document.getElementById('marquee');
+  var lastY = window.pageYOffset;
 
-  function onScroll() {
+  function update() {
     var y = window.pageYOffset;
     var h = document.documentElement;
     var max = h.scrollHeight - h.clientHeight;
@@ -876,14 +877,20 @@
     secs.forEach(function (s, i) { if (s && s.offsetTop <= mark) idx = i; });
     links.forEach(function (a, i) { a.classList.toggle('active', i === idx); });
     if (!reduce) {
-      var v = Math.abs(y - lastY); lastY = y;
-      boost += (Math.min(v, 46) * 1.5 - boost) * 0.12;
-      if (track) track.style.animationDuration = Math.max(12, 42 - boost) + 's';
+      lastY = y;
       floaters.forEach(function (f, i) { f.style.transform = 'translateY(' + (Math.min(y, 900) * (0.05 + i * 0.02)).toFixed(1) + 'px)'; });
     }
   }
+
+  /* one update per frame at most: the scroll handler never queues style work twice */
+  var queued = false;
+  function onScroll() {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(function () { queued = false; update(); });
+  }
   window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
+  update();
 
   /* ---------- mobile menu ---------- */
   var nav = document.getElementById('nav'), menuBtn = document.getElementById('menuBtn');
