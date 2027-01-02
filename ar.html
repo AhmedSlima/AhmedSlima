@@ -201,7 +201,7 @@
   .sec-head .aside{display:none}
 
   /* ---------- project cards ---------- */
-  .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+  .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}
   .card{position:relative;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--r);padding:24px;
     background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));overflow:hidden;
     transition:border-color .5s var(--ease),transform .5s var(--ease),box-shadow .5s var(--ease),background .5s var(--ease)}
@@ -384,11 +384,11 @@
     <div class="hero-inner">
       <p class="eyebrow rise" style="animation-delay:.05s"><i aria-hidden="true"></i>أحمد سليمة — مهندس برمجيات فول ستاك</p>
       <h1>
-        <span class="rise" style="animation-delay:.12s">هندسة البرمجيات من أولها إلى آخرها:</span>
+        <span class="rise" style="animation-delay:.12s">أبني البرمجيات من أولها إلى آخرها:</span>
         <span class="rise" style="animation-delay:.2s">قاعدة البيانات، <span dir="ltr">API</span>،</span>
         <span class="rise" style="animation-delay:.28s">الواجهة، <span class="accent">والنشر</span>.</span>
       </h1>
-      <p class="lede rise" style="animation-delay:.36s"><span dir="ltr">C#</span> و<span dir="ltr">.NET</span> في الباك إند، وPython في الأدوات والرؤية الحاسوبية، وTypeScript وCloudflare وPostgres في التشغيل. يُنجَز كل مشروع من مستودع فارغ إلى نظام منشور: منصة، أو API، أو تطبيق، أو أداة ذكاء اصطناعي.</p>
+      <p class="lede rise" style="animation-delay:.36s"><span dir="ltr">C#</span> و<span dir="ltr">.NET</span> في الباك إند، وPython في الأدوات والرؤية الحاسوبية، وTypeScript وCloudflare وPostgres في التشغيل. يشمل العمل منصات وواجهات API وتطبيقات وأدوات ذكاء اصطناعي.</p>
       <div class="hero-actions rise" style="animation-delay:.44s">
         <a class="btn" href="#projects">استعراض المشاريع <span class="arrow">→</span></a>
         <a class="btn ghost" href="https://github.com/AhmedSlima" target="_blank" rel="noopener">حساب GitHub <span class="arrow">↗</span></a>
@@ -414,75 +414,39 @@
       <div class="sec-head reveal">
         <p class="kicker">01 — المشاريع</p>
         <h2>مشاريع مختارة</h2>
-        <p class="muted sec-intro">يوضّح كل مشروع النظام ومعمارِيته والتقنيات المستخدمة فيه.</p>
+        <p class="muted sec-intro">أربعة مشاريع، موضّح في كل واحد ما يفعله وما أنجزته فيه.</p>
         <div class="aside"><a class="btn ghost sm" href="https://github.com/AhmedSlima" target="_blank" rel="noopener">كل المستودعات <span class="arrow">↗</span></a></div>
       </div>
 
       <div class="cards">
-        <article class="card hasshot reveal" id="matheng">
-          <figure class="shot"><img src="matheng.jpg" alt="الصفحة الرئيسية لمنصة MathEng" width="1200" height="769" loading="lazy"></figure>
-          <div>
-            <div class="card-top"><span class="idx">01</span><h3>MathEng</h3><time class="yr" datetime="2026">2026</time></div>
-            <p class="desc">منصة تعليمية لمادة الرياضيات في المرحلتين الابتدائية والإعدادية: دروس مسجلة، وحصص مباشرة مدتها 60 دقيقة، واختبارات تُصحَّح آليًا، ومتابعة لولي الأمر، ومدفوعات بتحويل يدوي تراجعها الإدارة مع الإيصال، وأكواد تفعيل تفتح صفًا كاملًا أو مستوى أو دروسًا محددة وتضيف حصصًا مجانية. يتحدد السعر والمنهج حسب المسار الدراسي للطالب. منشورة في الإنتاج منذ ديسمبر 2026.</p>
-            <p class="stack">Cloudflare Workers وPages، Neon Postgres، TypeScript، Backblaze B2. صُمم المشروع ونُفذ بمساعدة الذكاء الاصطناعي.</p>
-            <div class="links"><a href="https://matheng.pages.dev/" target="_blank" rel="noopener">الموقع <span class="arrow">↗</span></a></div>
-          </div>
+        <article class="card reveal" id="xcelerate">
+          <div class="card-top"><span class="idx">01</span><h3>Xcelerate</h3><time class="yr" datetime="2026">2026</time></div>
+          <p class="desc">منصة تعليمية نُفذت بفريق من ثلاثة. أنجزت الصفحة الرئيسية وعددًا من صفحات الفرونت إند.</p>
+          <p class="stack">HTML، CSS، JavaScript.</p>
         </article>
 
-        <article class="card reveal" id="zabbatha">
-          <div class="card-top"><span class="idx">02</span><h3>ظبّطها</h3><time class="yr" datetime="2026">2026</time></div>
-          <p class="desc">منصة للعمل بالورديات والخدمات المنزلية في السوق المصري. يتصفح العاملون والصنايعية الورديات ويتقدمون إليها، وينشر أصحاب العمل والأفراد الطلبات ويختارون المتقدمين، ويسجل التطبيق الحضور والتقييمات. صلاحيات حسب الدور، ولوحة إدارة للأماكن والمستخدمين، وتطبيق Flutter يعمل أيضًا على الويب. خادم العرض التجريبي متوقف حاليًا، ولذلك لا يُدرج رابط مباشر.</p>
-          <p class="stack"><span dir="ltr">.NET 8</span>، Flutter، PostgreSQL، JWT.</p>
+        <article class="card reveal" id="matheng">
+          <div class="card-top"><span class="idx">02</span><h3>MathEng</h3><time class="yr" datetime="2026">2026</time></div>
+          <p class="desc">منصة تعليمية لمادة الرياضيات في المرحلتين الابتدائية والإعدادية: دروس مسجلة، وحصص مباشرة مدتها 60 دقيقة، واختبارات تُصحَّح آليًا، ومتابعة لولي الأمر، ومدفوعات بتحويل يدوي تُراجع مع الإيصال، وأكواد تفعيل تفتح صفًا كاملًا أو مستوى أو دروسًا محددة. يتحدد السعر والمنهج حسب المسار الدراسي. منشورة منذ ديسمبر 2026، صُممت ونُفذت من أولها إلى آخرها بمساعدة الذكاء الاصطناعي.</p>
+          <p class="stack">Cloudflare Workers وPages، Neon Postgres، TypeScript، Backblaze B2.</p>
+          <div class="links"><a href="https://matheng.pages.dev/" target="_blank" rel="noopener">الموقع <span class="arrow">↗</span></a></div>
         </article>
 
         <article class="card reveal" id="khatwaty">
           <div class="card-top"><span class="idx">03</span><h3>خطوتي</h3><time class="yr" datetime="2026">2026</time></div>
-          <p class="desc">منصة تنظّم متابعة أطفال التوحد بين الأخصائي وولي الأمر والطفل. يحدد الأخصائي الأنشطة، ويراجع ولي الأمر التقدم، ويعمل الطفل على واجهة قائمة على الصور. يشارك في المشروع أحد عشر شخصًا، أربعة منهم في الباك إند، وتشمل المساهمة هنا الـAPI وقاعدة البيانات والتحقق من الهوية.</p>
+          <p class="desc">منصة تنظّم متابعة أطفال التوحد بين الأخصائي وولي الأمر والطفل: يحدد الأخصائي الأنشطة، ويراجع ولي الأمر التقدم، ويعمل الطفل على واجهة قائمة على الصور. يشارك في المشروع أحد عشر شخصًا، أربعة منهم في الباك إند، وعملت على الـAPI وقاعدة البيانات والتحقق من الهوية.</p>
           <p class="stack">ASP.NET Core، EF Core، SQL Server، JWT. المستودع خاص بالفريق.</p>
         </article>
 
         <article class="card reveal" id="eshara">
           <div class="card-top"><span class="idx">04</span><h3>إشارة</h3><time class="yr" datetime="2026">2026</time></div>
-          <p class="desc">مترجم للغة الإشارة العربية يعمل بكاميرا الحاسوب المحمول. يستخرج MediaPipe 21 نقطة لمعالم اليد، ويحدد المصنّف الحرف، وينطقه التطبيق بالعربية مع تجمّع الحروف في جملة. بلغت دقة المصنّف المدرَّب 96.2% على مجموعة بيانات من 14,202 صورة و32 حرفًا. نُفذ بفريق من ثلاثة لمقرر الرؤية الحاسوبية.</p>
+          <p class="desc">مترجم للغة الإشارة العربية يعمل بكاميرا الحاسوب المحمول: يستخرج MediaPipe 21 نقطة لمعالم اليد، ويحدد المصنّف الحرف، وينطقه التطبيق بالعربية مع تجمّع الحروف في جملة. بلغت دقة المصنّف المدرَّب 96.2% على مجموعة بيانات من 14,202 صورة و32 حرفًا. نُفذ بفريق من ثلاثة.</p>
           <p class="stack">Python، MediaPipe، OpenCV، scikit-learn، gTTS.</p>
           <div class="links"><a href="https://github.com/AhmedSlima/arsl-translator" target="_blank" rel="noopener">الكود على GitHub <span class="arrow">↗</span></a></div>
         </article>
-
-        <article class="card hasshot reveal" id="assistant">
-          <figure class="shot"><img src="assistant.jpg" alt="صفحة مشروع المساعد الشخصي" width="1200" height="750" loading="lazy"></figure>
-          <div>
-            <div class="card-top"><span class="idx">05</span><h3>مساعد شخصي بالذكاء الاصطناعي</h3><time class="yr" datetime="2026">2026</time></div>
-            <p class="desc">مساعد مفتوح المصدر يُستخدم عبر واتساب. يرد من خلال WhatsApp Cloud API الرسمي، ويوزّع كل طلب على مزوّدي نماذج مجانية ويبدّل النموذج عند بلوغ حدّه، ويتضمن وكيل برمجة يخطط للمهمة ويكتب الملفات ويشغّل الاختبارات ويعرض النتيجة.</p>
-            <p class="stack">Python، WhatsApp Cloud API، Supabase، Judge0.</p>
-            <div class="links">
-              <a href="https://github.com/AhmedSlima/personal-assistant" target="_blank" rel="noopener">الكود على GitHub <span class="arrow">↗</span></a>
-              <a href="https://ahmedslima.github.io/personal-assistant/" target="_blank" rel="noopener">صفحة المشروع <span class="arrow">↗</span></a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card hasshot reveal" id="code-illa-rob3">
-          <figure class="shot"><img src="code-illa-rob3.jpg" alt="صفحة ديمو كود إلا ربع" width="1200" height="750" loading="lazy"></figure>
-          <div>
-            <div class="card-top"><span class="idx">06</span><h3>كود إلا ربع</h3><time class="yr" datetime="2026">2026</time></div>
-            <p class="desc">شركة برمجيات بالذكاء الاصطناعي تُدار بالصوت. يتلقى وكيل CEO الطلب ويسنده إلى مهندسين متخصصين في التخطيط والأمان والباك إند والفرونت إند والاختبار والـDevOps، ويعود الفريق بمشروع يعمل. تعرض صفحة العرض التجريبي المكتب وفريق العمل.</p>
-            <p class="stack">Python، نظام متعدد الوكلاء، Supabase.</p>
-            <div class="links"><a href="https://ahmedslima.github.io/personal-assistant/jarvis.html" target="_blank" rel="noopener">عرض تجريبي <span class="arrow">↗</span></a></div>
-          </div>
-        </article>
-
-        <article class="card reveal" id="xcelerate">
-          <div class="card-top"><span class="idx">07</span><h3>Xcelerate</h3><time class="yr" datetime="2026">2026</time></div>
-          <p class="desc">منصة تعليمية نُفذت بفريق من ثلاثة. تشمل المساهمة الصفحة الرئيسية وعددًا من صفحات الفرونت إند.</p>
-          <p class="stack">HTML، CSS، JavaScript.</p>
-        </article>
-
-        <article class="card reveal" id="academy-platform">
-          <div class="card-top"><span class="idx">08</span><h3>منصة الأكاديميات</h3><time class="yr" datetime="2026">2026، تحت التطوير</time></div>
-          <p class="desc">منتج متعدد المستأجرين لأكاديميات الدروس الخصوصية. تعمل كل أكاديمية على نطاق فرعي خاص بها مع عزل البيانات، وتدير الأكاديمية الطلاب والمجموعات والحضور ومستحقات المدرسين والإيرادات والمصروفات والامتحانات.</p>
-          <p class="stack">تصميم متعدد المستأجرين على PostgreSQL.</p>
-        </article>
       </div>
+
+      <p class="muted reveal" style="margin-top:26px">مشاريع وبراندات أخرى قيد العمل وستُضاف هنا.</p>
 
       <div class="stats reveal">
         <div class="stat"><b data-count="96.2" data-suffix="%">96.2%</b><span>دقة مصنّف إشارة</span></div>
@@ -516,13 +480,13 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <p class="kicker">03 — نبذة</p>
-        <h2>منهج العمل</h2>
+        <h2>كيف أعمل</h2>
       </div>
       <div class="about">
         <div class="reveal">
-          <p>العمل المعروض هنا هندسة برمجيات تُنجَز عبر الطبقات كاملة: تصميم قواعد البيانات العلائقية، وواجهات الخدمات، والتحقق من الهوية والصلاحيات، وتنفيذ الواجهات، والنشر. يشمل النطاق منصة تعليمية، ومنصة للعمل بالورديات، وأداة رؤية حاسوبية، ومساعدًا للذكاء الاصطناعي، كل منها نظام يعمل لا نموذج أولي.</p>
-          <p>تختلف المشاريع في مجالها عن قصد، ويستدعي كل منها جزءًا مختلفًا من التخصص نفسه: تصميم الجداول وسلامة البيانات، والصلاحيات حسب الدور، والمعالجة غير المتزامنة، واستدلال النماذج، وواجهات موجهة لمستخدمين غير تقنيين.</p>
-          <p>يتحمل الباك إند معظم العمل: تصميم الجداول، وواجهات الخدمات، والتحقق من الهوية، والنشر، مع قدرة كافية في الفرونت إند والكلاود لتسليم نظام كامل دون الاعتماد على فريق آخر.</p>
+          <p>أبني البرمجيات من أولها إلى آخرها: نموذج البيانات، والـAPI، والواجهة، والنشر. يتحمل الباك إند معظم العمل، بـC# و.NET أو بـPython، مع قدرة كافية في الفرونت إند والكلاود لتسليم نظام كامل دون الاعتماد على فريق آخر.</p>
+          <p>المشاريع الأربعة في مجالات مختلفة عن قصد، وكل منها احتاج الانضباط نفسه: تصميم جداول يصمد، وصلاحيات مطبقة فعليًا لا مفترضة، ونشر يبقى يعمل بعد الإطلاق.</p>
+          <p>التطوير بمساعدة الذكاء الاصطناعي جزء من الأدوات: المعمار وقرارات التنفيذ تبقى لي، والتنفيذ يمضي أسرع.</p>
         </div>
         <div class="panel reveal">
           <div class="panel-head"><span>سجل التنفيذ</span><span>2026</span></div>
@@ -530,7 +494,7 @@
           <div class="mile"><span class="yr">2026</span><span>منصة خطوتي</span></div>
           <div class="mile"><span class="yr">2026</span><span>واجهة <span dir="ltr">Xcelerate</span></span></div>
           <div class="mile"><span class="yr">2026</span><span><span dir="ltr">CCNA Routing and Switching</span>، <span dir="ltr">NTI</span> و<span dir="ltr">Digital Egypt</span>، 90 ساعة تقنية</span></div>
-          <div class="mile"><span class="yr">الآن</span><span>منصة الأكاديميات قيد التطوير</span></div>
+          <div class="mile"><span class="yr">الآن</span><span>مشاريع أخرى قيد العمل</span></div>
         </div>
       </div>
     </div>
@@ -544,7 +508,7 @@
       </div>
       <div class="contact">
         <div class="reveal">
-          <p>للاستفسارات المهنية، استخدم النموذج في الصفحة الإنجليزية أو أي من الروابط المدرجة.</p>
+          <p>للعمل أو المشروع أو أي سؤال، استخدم النموذج أو أي من الروابط المدرجة.</p>
           <div class="contact-links">
             <a href="https://github.com/AhmedSlima" target="_blank" rel="noopener">GitHub <span class="arrow">↗</span></a>
             <a href="https://linkedin.com/in/ahmed-slima-383187241" target="_blank" rel="noopener">LinkedIn <span class="arrow">↗</span></a>

@@ -13,14 +13,12 @@ Full-stack development of software across categories rather than one niche: web 
 
 ## Projects
 
-- MathEng (2026, in production): a teaching platform for primary and preparatory mathematics. Recorded lessons, 60-minute live sessions, auto-graded quizzes, parent follow-up, manual transfer payments reviewed by an administrator against the receipt, and activation codes that unlock a grade, a level or specific lessons and add free sessions. Pricing and curriculum follow the student's curriculum track. https://matheng.pages.dev/
-- Zabbatha / ظبّطها (2026): a shift-work and home-services marketplace for the Egyptian market. Workers browse and apply for shifts; employers post work and select applicants; attendance, ratings, role-based authorisation and an administrative panel. .NET 8, Flutter, PostgreSQL, JWT. The demonstration back end is currently offline.
+- Xcelerate (2026): an educational platform built with a team of three; the contribution covers the home page and several other front-end pages. HTML, CSS, JavaScript.
+- MathEng (2026, live): a teaching platform for primary and preparatory mathematics. Recorded lessons, 60-minute live sessions, auto-graded quizzes, parent follow-up, manual transfer payments reviewed against the receipt, and activation codes that unlock a grade, a level or specific lessons. Pricing and curriculum follow the student's track. https://matheng.pages.dev/
 - Khatwaty / خطوتي (2026): a platform that organises the follow-up of autistic children between the specialist, the parent and the child. Eleven contributors, four of them on the back end; the contribution covers the API, the database and authentication. ASP.NET Core, EF Core, SQL Server, JWT. The repository is private to the team.
 - Eshara / إشارة (2026): an Arabic sign-language translator that runs on a laptop camera. MediaPipe extracts 21 hand landmarks, a classifier identifies the letter and the application speaks it in Arabic. 96.2% accuracy on a 14,202-image dataset of 32 letters. Python, MediaPipe, OpenCV, scikit-learn. https://github.com/AhmedSlima/arsl-translator
-- Personal AI Assistant (2026): an open-source assistant operated over WhatsApp, distributing each request across free model providers and switching model at the limit, with a coding agent that plans a task, writes the files and runs the tests. Python, WhatsApp Cloud API, Supabase. https://github.com/AhmedSlima/personal-assistant
-- Code Illa Rob3 / كود إلا ربع (2026): an AI software company operated by voice; a coordinating agent delegates the request to specialist engineers for architecture, security, back end, front end, QA and DevOps. https://ahmedslima.github.io/personal-assistant/jarvis.html
-- Xcelerate (2026): an educational platform delivered by a team of three; the contribution covers the home page and several other front-end pages.
-- Academy Platform (2026, in development): a multi-tenant product for tutoring centres, each academy on its own subdomain with isolated data.
+
+More projects and brands are on the way.
 
 ## Skills
 
